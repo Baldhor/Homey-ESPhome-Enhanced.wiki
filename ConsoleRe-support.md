@@ -18,11 +18,10 @@ To activate it, you *must* configure a channel (preferably unique :)).
 => just open it in a large enough screen (computer :))
 
 
-Setting screen:
+# Setting screen:
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/32907128-3ef7-4f76-aa58-b2cd2e8d2eed)
 
-
-Console.re sample:
+# Console.re sample:
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/de1f175f-bd9b-47f2-8fca-b0867166358d)
 
 
