@@ -14,7 +14,7 @@ However anyone can access your channel (they just need to find it ...) => it's a
 In the app settings, you can enable/disabled consolere.
 To activate it, you *must* configure a channel (preferably unique :)).
 
-=> the setting page show you the link to access consolre.re on your channel: console.re/<channel>
+=> the setting page show you the link to access consolre.re on your channel: console.re/\<channel>
 => just open it in a large enough screen (computer :))
 
 
