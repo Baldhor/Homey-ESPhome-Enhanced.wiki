@@ -1,0 +1,106 @@
+# DISCLAIMER
+1. This chapter include a lot of information and screenshot which may not be up to date!
+   While I will try my best to keep them relevant, open a documentation issue if you find any misleading information.
+
+2. The bearer token functionnality (constraint ie explained in its own chapter)
+
+
+# Introduction
+ESPhome application come with a "Wizard" driver, it is difficult to compare it with other "standard" drivers!
+It allows you to manage all your ESPhome device within a single interface.
+
+# General concept / Why
+ESPhome devices are great peace of engineering, they include a CPU (ESP32, ..) and can be configured to do a lot of things.
+Here, the word "configured" is really outmatched, it's mostly more about "programmed".
+You could use a single ESPhome embeded device to handle so many things ...
+
+And that's why I made a Wizard!
+
+Homey device are based on capabilities, actually all "home automation" things are capability based.
+They expect a device to do a single thing, or at least related to the same thing.
+But it's far from a thruth.
+
+For exemple, there are devices with several buttons, you could use one to control a light bubble, and another to control your heater, alarm or whatever YOU WANT!
+
+1st conclusion:
+=> A real world device could be matched with **many "home automation" device**
+=> In other words: You may want to consider each button of your real world device as different devices!
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/cdf1c153-4b72-47b3-b078-3a439a50e8ed)
+
+
+You could also have a device which provide a relevant information for every other devices!
+For exemple, an external temperature sensor which you want to appear in several room of your home (front garden, back garden, ... whatever).
+
+2nd conclusion:
+=> A real world device could be matched with many "home autoamtion" device **for the same capability**
+=> In other words: You may want to use the same button in several rooms
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/00d0058a-5534-44e8-9b58-dc105f31ca52)
+
+You could also wants a device to resume the temperature of all your house.
+So you expect in a select device to have access to the tempature of all your devices.
+
+3rd conclusion:
+=> A "home automation" device should not be limited to a single "real world" device
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/dc0b6672-2668-4f53-bb6f-81d9d17dd9f4)
+
+In short, who the hell in this world decided how the users should handle their own home!
+Bring back freedom to peoples!
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/43521d61-0f25-4554-b14a-ff5de316f2ce)
+
+
+# Detailed concept / How
+
+Even if this chapter means to be detailed, it's actually simple once the general concept is understood.
+
+In Homey (like most "home automation" system), a device is:
+- A virtual object => named "virtual device" in ESPhome for Homey application
+- It has one or several capabilities : measure_humidity, button, switch, light, ...
+- A class: this concept bring a default behaviour to the device, and is out of the bound of this user guide (have fun testing different class for your device)
+
+In ESPhome, a device is:
+- A physical object (with a CPU and a configuration) => named "physical device" in ESPhome for Homey application
+- It has several entities: you can see it as different 'software'
+- Each entities has one or more attributs: state (on/off, interger value, float value, ...), position, button, switch, ...
+
+In the design of the ESPhome for Homey application, we consider a native capability to be the couple "one attribut of an entity".
+**You decide** which "capability" of a "virtual device" match with which "native capability" of a "physical device".
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/fb91d0e6-c10e-475b-bff5-cb0d61c7640d)
+
+Each native capability has its own characteristics (defined by the ESPhome device itself), organized in the application as "configs" and "constraints".
+In the ESPhome for Homey application, you can overwrite some of them (but not all ... at least for now).
+
+Have fun exploring the possibilities.
+
+# Functionnalities of the ESPhome for Homey "Wizard"
+/!\ Refer to bearer token chapter for some limitations
+
+* Connect to a new physical device:
+** Using IP address and Port
+** Encryption key and password are supported (encryption key is recommended)
+* Create a new virtual device
+** Add, modify and delete a capability, including:
+*** Name, Zone and Class of a virtual device
+*** Which native capability is matched: you can change it, and even pick one of another physical device
+*** Modify characteristics of a capability: 
+* Modify a physical device
+** Name, IP address, Port, Encryption key and Password
+
+# Bearer token limitations
+Thanks for Athom BV consistancy in their SDK and API, some functionnalities require to retrieve and input your "bearer token".
+Thanks Athom BV, the bearer token expire regularly, so you need to input it whenever you want to access those functionnalities ...
+
+The bearer token can be input in the main page (first page) of the wizard, and will be valid for the current Wizard session.
+=> If you leave the Wizard, you will need to input it again ...
+
+The bearer token can be retrieved using the developper tool of your prefered browser, the details are out of this guide perimeter.
+
+The functionnalities concerned are:
+- Modification of the name and zone of a virtual device
+- Deletion of a virtual device
+
+You can do all those from the standard Homey interface, so no big deal here.
