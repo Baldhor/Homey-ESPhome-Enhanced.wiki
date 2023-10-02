@@ -11,9 +11,7 @@ Few weeks later, I end up owner of the app on the Homey store, and so I released
 # DISCLAIMER
 1. This chapter include a lot of information and screenshot which may not be up to date!
    While I will try my best to keep them relevant, open a documentation issue if you find any misleading information.
-
 2. The bearer token functionnality (constraint) is explained in its own chapter)
-
 
 # Introduction
 ESPhome application come with a "Wizard" driver, it is difficult to compare it with other "standard" drivers!
@@ -28,6 +26,7 @@ You could use a single ESPhome embeded device to handle so many things ...
 
 And that's why I made a Wizard!
 
+## Many to One
 Homey device are based on capabilities, actually all "home automation" things are capability based.
 They expect a device to do a single thing, or at least related to the same thing.
 But it's far from a thruth.
@@ -40,7 +39,7 @@ For exemple, there are devices with several buttons, you could use one to contro
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/cdf1c153-4b72-47b3-b078-3a439a50e8ed)
 
-
+## Many to One
 You could also have a device which provide a relevant information for every other devices!
 For exemple, an external temperature sensor which you want to appear in several room of your home (front garden, back garden, ... whatever).
 
