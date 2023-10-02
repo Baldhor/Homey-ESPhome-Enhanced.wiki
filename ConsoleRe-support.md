@@ -5,6 +5,8 @@ Using this solution, the logs can be seen by all users.
 
 **Usage of console.re is for private use, do not keep the functionnality enabled if you do not need it!**
 
+> console.re will de disabled automatically after 2 days of continious use
+
 # About confidentiality
 Yes, logs can contains personnal data (ip address, and so on, ...) so it should not be activated constantly, but only for investigations!
 ConsoleRe include a "channel", your app publish on the channel you decide.
