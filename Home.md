@@ -116,9 +116,10 @@ The functionnalities concerned are:
 - Modification of the name and zone of a virtual device
 - Deletion of a virtual device
 
-You can do all those from the standard Homey interface, so no big deal here.
+> You can do all those from the standard Homey interface, so no big deal here.
 
-> You can retrieve your token from a web browser (you cannot from the Homey app on your phone)
+
+You can retrieve your token from a web browser (you cannot from the Homey app on your phone):
 > Start the wizard
 > Open the developper tool (usually F12)
 > Go to the network tab
