@@ -1,7 +1,6 @@
 # DISCLAIMER
 1. This chapter include a lot of information and screenshot which may not be up to date!
    While I will try my best to keep them relevant, open a documentation issue if you find any misleading information.
-
 2. The bearer token functionnality (constraint ie explained in its own chapter)
 
 
