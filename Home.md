@@ -26,7 +26,7 @@ You could use a single ESPhome embeded device to handle so many things ...
 
 And that's why I made a Wizard!
 
-## Many to One
+## Each One its capability
 Homey device are based on capabilities, actually all "home automation" things are capability based.
 They expect a device to do a single thing, or at least related to the same thing.
 But it's far from a thruth.
@@ -49,6 +49,7 @@ For exemple, an external temperature sensor which you want to appear in several 
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/00d0058a-5534-44e8-9b58-dc105f31ca52)
 
+## One to Many
 You could also wants a device to resume the temperature of all your house.
 So you expect in a select device to have access to the tempature of all your devices.
 
@@ -57,11 +58,11 @@ So you expect in a select device to have access to the tempature of all your dev
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/dc0b6672-2668-4f53-bb6f-81d9d17dd9f4)
 
+## Many to Many
 In short, who the hell in this world decided how the users should handle their own home!
 Bring back freedom to peoples!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/43521d61-0f25-4554-b14a-ff5de316f2ce)
-
 
 # Detailed concept / How
 
