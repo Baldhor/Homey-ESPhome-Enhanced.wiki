@@ -17,7 +17,7 @@ Few weeks later, I end up owner of the app on the Homey store, and so I released
 ESPhome application come with a "Wizard" driver, it is difficult to compare it with other "standard" drivers!
 It allows you to manage all your ESPhome device within a single interface.
 
-=> It can be accessed through the '+' (Add a device) from any zone
+> It can be accessed through the '+' (Add a device) from any zone
 
 # General concept / Why
 ESPhome devices are great peace of engineering, they include a CPU (ESP32, ..) and can be configured to do a lot of things.
@@ -34,8 +34,8 @@ But it's far from a thruth.
 For exemple, there are devices with several buttons, you could use one to control a light bubble, and another to control your heater, alarm or whatever YOU WANT!
 
 1st conclusion:
-=> A real world device could be matched with **many "home automation" device**
-=> In other words: You may want to consider each button of your real world device as different devices!
+* A real world device could be matched with **many "home automation" device**
+* In other words: You may want to consider each button of your real world device as different devices!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/cdf1c153-4b72-47b3-b078-3a439a50e8ed)
 
@@ -44,8 +44,8 @@ You could also have a device which provide a relevant information for every othe
 For exemple, an external temperature sensor which you want to appear in several room of your home (front garden, back garden, ... whatever).
 
 2nd conclusion:
-=> A real world device could be matched with many "home autoamtion" device **for the same capability**
-=> In other words: You may want to use the same button in several rooms
+* A real world device could be matched with many "home autoamtion" device **for the same capability**
+* In other words: You may want to use the same button in several rooms
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/00d0058a-5534-44e8-9b58-dc105f31ca52)
 
@@ -54,7 +54,7 @@ You could also wants a device to resume the temperature of all your house.
 So you expect in a select device to have access to the tempature of all your devices.
 
 3rd conclusion:
-=> A "home automation" device should not be limited to a single "real world" device
+* A "home automation" device should not be limited to a single "real world" device
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/dc0b6672-2668-4f53-bb6f-81d9d17dd9f4)
 
@@ -92,22 +92,23 @@ Have fun exploring the possibilities.
 /!\ Refer to bearer token chapter for some limitations
 
 * Connect to a new physical device:
-** Using IP address and Port
-** Encryption key and password are supported (encryption key is recommended)
+* * Using IP address and Port
+* * Encryption key and password are supported (encryption key is recommended)
 * Create a new virtual device
-** Add, modify and delete a capability, including:
-*** Name, Zone and Class of a virtual device
-*** Which native capability is matched: you can change it, and even pick one of another physical device
-*** Modify characteristics of a capability: 
+* * Add, modify and delete a capability, including:
+* * * Name, Zone and Class of a virtual device
+* * * Which native capability is matched: you can change it, and even pick one of another physical device
+* * * Modify characteristics of a capability: 
 * Modify a physical device
-** Name, IP address, Port, Encryption key and Password
+* * Name, IP address, Port, Encryption key and Password
 
 # Bearer token limitations
 Thanks for Athom BV consistancy in their SDK and API, some functionnalities require to retrieve and input your "bearer token".
 Thanks Athom BV, the bearer token expire regularly, so you need to input it whenever you want to access those functionnalities ...
 
 The bearer token can be input in the main page (first page) of the wizard, and will be valid for the current Wizard session.
-=> If you leave the Wizard, you will need to input it again ...
+
+If you leave the Wizard, you will need to input it again ...
 
 The bearer token can be retrieved using the developper tool of your prefered browser, the details are out of this guide perimeter.
 
@@ -116,3 +117,14 @@ The functionnalities concerned are:
 - Deletion of a virtual device
 
 You can do all those from the standard Homey interface, so no big deal here.
+
+> You can retrieve your token from a web browser (you cannot from the Homey app on your phone)
+> Start the wizard
+> Open the developper tool (usually F12)
+> Go to the network tab
+> Select any "emit" calls
+> Find the bearer token (in the exemple below, it starts with 0572 and ends with 88ac)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/17c86f22-7387-40b6-ad60-798aa54fc9e0)
+
+
+
