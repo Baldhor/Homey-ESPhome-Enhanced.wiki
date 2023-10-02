@@ -120,11 +120,11 @@ The functionnalities concerned are:
 
 
 You can retrieve your token from a web browser (you cannot from the Homey app on your phone):
-> Start the wizard
-> Open the developper tool (usually F12)
-> Go to the network tab
-> Select any "emit" calls
-> Find the bearer token (in the exemple below, it starts with 0572 and ends with 88ac)
+* Start the wizard
+* Open the developper tool (usually F12)
+* Go to the network tab
+* Select any "emit" calls
+* Find the bearer token (in the exemple below, it starts with 0572 and ends with 88ac)
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/17c86f22-7387-40b6-ad60-798aa54fc9e0)
 
 
