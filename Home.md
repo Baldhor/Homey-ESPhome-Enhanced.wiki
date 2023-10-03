@@ -130,7 +130,7 @@ The bearer token can be input in the main page (first page) of the wizard, and w
 
 If you leave the Wizard, you will need to input it again ...
 
-The bearer token can be retrieved using the developper tool of your prefered browser, the details are out of this guide perimeter.
+The bearer token can be retrieved using the developper tool of your prefered browser, see below.
 
 The functionnalities concerned are:
 - Modification of the name and zone of a virtual device
