@@ -15,7 +15,7 @@ It loads all your configuration, so it can takes a few seconds to appear.
 * New users will not experience them
 * Old users need to rename all their physical devices: they have been named 'migrated<n>' during the migration
 2. Link to this Wiki
-3. See page 'Manage your virtual devices'
+3. See page 'Manage your virtual devices': #manage-your-virtual-devices-page
 4. See page 'Manage your physical devices'
 5. Simple shortcut to page 'New physical device'
 6. Simple shortcut to page 'New virtual device'
