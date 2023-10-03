@@ -20,7 +20,7 @@ It allows you to manage all your ESPhome device within a single interface.
 > It can be accessed through the '+' (Add a device) from any zone
 
 # General concept / Why
-ESPhome devices are great peace of engineering, they include a CPU (ESP32, ..) and can be configured to do a lot of things.
+ESPhome devices are great piece of engineering, they include a CPU (ESP32, ..) and can be configured to do a lot of things.
 Here, the word "configured" is really outmatched, it's mostly more about "programmed".
 You could use a single ESPhome embeded device to handle so many things ...
 
