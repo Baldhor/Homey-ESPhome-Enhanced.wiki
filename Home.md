@@ -8,10 +8,14 @@ I was looking to connect Homey to my ESPhome device using MQQT until I found thi
 
 Few weeks later, I end up owner of the app on the Homey store, and so I released my first version 0.3.0.
 
+<br/>
+
 # DISCLAIMER
 1. This chapter include a lot of information and screenshot which may not be up to date!
    While I will try my best to keep them relevant, open a documentation issue if you find any misleading information.
 2. The bearer token functionnality (constraint) is explained in its own chapter below
+
+<br/>
 
 # Introduction
 ESPhome application come with a "Wizard" driver, it is difficult to compare it with other "standard" drivers!
@@ -19,12 +23,16 @@ It allows you to manage all your ESPhome device within a single interface.
 
 > It can be accessed through the '+' (Add a device) from any zone
 
+<br/>
+
 # General concept / Why
 ESPhome devices are great piece of engineering, they include a CPU (ESP32, ..) and can be configured to do a lot of things.
 Here, the word "configured" is really outmatched, it's mostly more about "programmed".
 You could use a single ESPhome embeded device to handle so many things ...
 
 And that's why I made a Wizard!
+
+<br/>
 
 ## Each One its capability
 Homey device are based on capabilities, actually all "home automation" things are capability based.
@@ -39,6 +47,8 @@ For exemple, there are devices with several buttons, you could use one to contro
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/cdf1c153-4b72-47b3-b078-3a439a50e8ed)
 
+<br/>
+
 ## Many to One
 You could also have a device which provide a relevant information for every other devices!
 For exemple, an external temperature sensor which you want to appear in several room of your home (front garden, back garden, ... whatever).
@@ -49,6 +59,8 @@ For exemple, an external temperature sensor which you want to appear in several 
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/00d0058a-5534-44e8-9b58-dc105f31ca52)
 
+<br/>
+
 ## One to Many
 You could also wants a device to resume the temperature of all your house.
 So you expect in a select device to have access to the tempature of all your devices.
@@ -58,11 +70,15 @@ So you expect in a select device to have access to the tempature of all your dev
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/dc0b6672-2668-4f53-bb6f-81d9d17dd9f4)
 
+<br/>
+
 ## Many to Many
 In short, who the hell in this world decided how the users should handle their own home!
 Bring back freedom to peoples!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/43521d61-0f25-4554-b14a-ff5de316f2ce)
+
+<br/>
 
 # Detailed concept / How
 
@@ -88,6 +104,8 @@ In the ESPhome for Homey application, you can overwrite some of them (but not al
 
 Have fun exploring the possibilities.
 
+<br/>
+
 # Functionnalities of the ESPhome for Homey "Wizard"
 /!\ Refer to bearer token chapter for some limitations
 
@@ -101,6 +119,8 @@ Have fun exploring the possibilities.
 * * * Modify characteristics of a capability: 
 * Modify a physical device
 * * Name, IP address, Port, Encryption key and Password
+
+<br/>
 
 # Bearer token limitations
 Thanks for Athom BV consistancy in their SDK and API, some functionnalities require to retrieve and input your "bearer token".
