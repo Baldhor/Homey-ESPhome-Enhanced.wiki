@@ -5,12 +5,13 @@ The Wizard session can sometimes abruptly 'break', that's because Homey handle a
 
 Everytime the configuration is loaded / reloaded, it can take a few seconds (usually 5).
 
-
+<br/>
 # Form validation
 All pages including forms (group of fields the user can input into) work out the same way.
 
 The principles are described in the page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page).
 
+<br/>
 # Field format validation
 All input fields include constraints (format, required or not, ...).
 
@@ -23,11 +24,13 @@ Only the unusual constraints are listed here.
 * Encryption key:
     * Refer to ESPhome documentation: https://esphome.io/components/api.html
 
+<br/>
 # Access the Wizard
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/760b2ff2-5481-4c96-80f0-f6af09115058)
 
 > Yes, that's 5 clicks just to open it ... I'm not responsible for Athom BV user experience
 
+<br/>
 # Main page
 This is the main page which open when you start the Wizard.
 * It loads all your configuration, so it can takes a few seconds to appear
@@ -49,6 +52,7 @@ This is the main page which open when you start the Wizard.
 * It allow you to quickly **add a new virtual device**
 7. See [bearer token limitations](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations) chapter
 
+<br/>
 # Manage your virtual devices page
 This page summarize your physical devices and virtual devices.
 
@@ -70,6 +74,7 @@ It's where you really start to manage your configuration and all your virtual de
 6. Go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
 * The starting point to check the details of a virtual device, modify or delete it!
 
+<br/>
 # Manage your physical devices page
 This page help you manage your physical devices.
 
@@ -83,6 +88,7 @@ This page help you manage your physical devices.
 4. Go to page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page)
 * Hint: edit!
 
+<br/>
 # New physical device page
 This page help you connect to a new physical device.
 
@@ -92,6 +98,7 @@ Newly added physical device will be available for use in one (or many) virtual d
 Refer to page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page)
 > It's actually the same page, but with a different title and processing when you click the apply button
 
+<br/>
 # Edit physical device page
 This page help you modify your physical device: name, ip address, port, encryption key and password can all be modified!
 
@@ -111,6 +118,7 @@ This page help you modify your physical device: name, ip address, port, encrypti
 
 Wonder about field format? Refer to [Field format validation](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#field-format-validation)
 
+<br/>
 # New virtual device page
 New virtual device page ... I think you got the point, right?
 
@@ -131,6 +139,7 @@ As a first step, you need to give it a name, a zone and a class!
 4. Apply the modification(s)
 * It will reload the configuration and go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
 
+<br/>
 # Edit virtual device page
 This one is going to be complicated to explain, sit down, breath, ... :)
 
@@ -159,6 +168,8 @@ But you can also add and modify capabilities!
 7. Go to page Edit capability
 * Allows to edit the capability
 
+<br/>
 # New capability page
 
+<br/>
 # Edit capability page
