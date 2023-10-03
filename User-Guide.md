@@ -48,6 +48,7 @@ This is the main page which open when you start the Wizard.
 * Old users need to rename all their physical devices to get ride of it
 > They have been named 'migrated\<n\>' during the migration from the old Wizard ...
 2. Link to this Wiki
+* You are there, keep reading :)
 3. Go to page [Manage your virtual devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-virtual-devices-page)
 * Hint: manage!
 4. Go to page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
