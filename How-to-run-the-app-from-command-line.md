@@ -3,6 +3,8 @@ Currently there are no external log support, and it makes it difficult to invest
 I'm working on console.re support: https://console.re/
 But in the meantime, the only way to collect enough logs would be to run the app from the command line
 
+<br/>
+
 # Requirements
 GIT, NodeJS, and Homey must be installed on a computer.
 
@@ -12,6 +14,8 @@ For windows :
 - Start a command interface : cmd.exe
 - Install homey client: npm i -g homey
 - Log into homey client: homey login
+
+<br/>
 
 # Building and running the app in dev mode
 - Start a command interface : cmd.exe
