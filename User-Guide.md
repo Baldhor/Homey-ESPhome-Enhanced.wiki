@@ -63,6 +63,12 @@ This page help you manage your physical devices.
 * Hint: edit!
 
 # New physical device page
+This page help you connect to a new physical device.
+Newly added physical device will be available for use in one (or many) virtual device(s).
+> If you end your Wizard session before using them, the application will 'forget' them
+
+Refer to page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page)
+> It's actually the same page, but with a different title and processing when you click the apply button
 
 # Edit physical device page
 This page help you modify your physical device: name, ip address, port, encryption key and password can all be modified!
