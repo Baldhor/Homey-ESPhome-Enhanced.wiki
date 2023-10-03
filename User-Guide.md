@@ -1,5 +1,6 @@
 # DISCLAIMER
 All screen captures are based on a web browser, but it apply to your phone Homey application too.
+
 The Wizard session can sometimes abruptly 'break', that's because Homey handle a 'timeout' ...
 
 Everytime the configuration is loaded / reloaded, it can take a few seconds (usually 5).
@@ -32,6 +33,7 @@ This is the main page which open when you start the Wizard.
 
 # Manage your virtual devices page
 This page summarize your physical devices and virtual devices.
+
 It's where you really start to manage your configuration and all your virtual devices.
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/12db6c5b-4c79-4b76-a96d-99c7394f15d3)
@@ -65,6 +67,7 @@ This page help you manage your physical devices.
 
 # New physical device page
 This page help you connect to a new physical device.
+
 Newly added physical device will be available for use in one (or many) virtual device(s).
 > If you end your Wizard session before using them, the application will 'forget' them
 
@@ -92,11 +95,13 @@ Wonder about field format? Refer to [Field format validation](https://github.com
 
 # New virtual device page
 New virtual device page ... I think you got the point, right?
+
 As a first step, you need to give it a name, a zone and a class!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/167897e3-9bb6-42c5-b284-4ef07c397649)
 1. back ... I need to explain once more?
 2. I suppose you got it ...
+* Once the virtual device is created, it will go automatically to the page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-capability-device-page)
 3. Choose a class for your device
 * By default, it use the zone from which you started the Wizard
 * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
@@ -107,6 +112,11 @@ As a first step, you need to give it a name, a zone and a class!
 * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
 
 # Edit virtual device page
+This one is going to be complicated to explain, sit down, breath, ... :)
+
+It starts all the same as the page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/1093ac8c-8e98-411b-835a-f6d81839e706)
 
 # New capability device page
 
