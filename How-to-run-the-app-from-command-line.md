@@ -1,7 +1,5 @@
 # Why
-Currently there are no external log support, and it makes it difficult to investigate or implement new features.
-I'm working on console.re support: https://console.re/
-But in the meantime, the only way to collect enough logs would be to run the app from the command line
+Why not :)
 
 <br/>
 
