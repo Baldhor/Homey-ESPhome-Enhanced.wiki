@@ -11,7 +11,7 @@ For windows :
 - Install NodeJS: https://nodejs.org/en/download/
 - Start a command interface : cmd.exe
 - Install homey client: npm i -g homey
-- Lot into homey client: homey login
+- Log into homey client: homey login
 
 # Building and running the app in dev mode
 - Start a command interface : cmd.exe
