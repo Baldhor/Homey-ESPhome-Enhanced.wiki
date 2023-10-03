@@ -5,6 +5,7 @@ The Wizard session can sometimes abruptly 'break', that's because Homey handle a
 
 Everytime the configuration is loaded / reloaded, it can take a few seconds (usually 5).
 
+
 # Form validation
 All pages including forms (group of fields the user can input into) work out the same way.
 
