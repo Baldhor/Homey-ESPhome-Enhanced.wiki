@@ -5,6 +5,23 @@ The Wizard session can sometimes abruptly 'break', that's because Homey handle a
 
 Everytime the configuration is loaded / reloaded, it can take a few seconds (usually 5).
 
+# Form validation
+All pages includings forms (group of fields the user can input into) work out the same way.
+
+The principles are described in the page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page).
+
+# Field format validation
+All input fields include constraints (format, required or not, ...).
+
+Only the unusual constraints are listed here.
+> I'm not going to teach you the format of an IP address!
+* Physical device NAME:
+    * Start by a letter
+    * Can include uppoer case, lower case, number and space
+    * No special characters like '-', '/', '_', ...
+* Encryption key:
+    * Refer to ESPhome documentation: https://esphome.io/components/api.html
+
 # Access the Wizard
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/760b2ff2-5481-4c96-80f0-f6af09115058)
 
@@ -102,13 +119,13 @@ As a first step, you need to give it a name, a zone and a class!
 1. back ... I need to explain once more?
 2. Choose a zone/class for your device
 * Zone
- * By default, it use the zone from which you started the Wizard
-* * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
+    * By default, it use the zone from which you started the Wizard
+    * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
 * Class
-* * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
-* * The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
-* * If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
-* * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
+    * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
+    * The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
+    * If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
+    * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
 3. Just an overview of the possible class to choose from
 4. Apply the modification(s)
 * It will reload the configuration and go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
@@ -125,13 +142,13 @@ But you can also add and modify capabilities!
 1. back ... I need to explain once more?
 2. Choose a zone/class for your device
 * Zone
-* * By default, it use the zone from which you started the Wizard
-* * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
+    * By default, it use the zone from which you started the Wizard
+    * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
 * Class
-* * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
-* * The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
-* * If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
-* * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
+    * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
+    * The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
+    * If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
+    * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
 3. Just an overview of the possible class to choose from
 4. Apply the modification(s)
 * It will reload the configuration and go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
@@ -144,12 +161,3 @@ But you can also add and modify capabilities!
 # New capability page
 
 # Edit capability page
-
-# Field format validation
-Only the unusual constraints are listed here. I'm not going to teach you the format of an IP address!
-* Physical device NAME:
-* * Start by a letter
-* * Can include uppoer case, lower case, number and space
-* * No special characters like '-', '/', '_', ...
-* Encryption key:
-* * Refer to ESPhome documentation: https://esphome.io/components/api.html
