@@ -100,27 +100,50 @@ As a first step, you need to give it a name, a zone and a class!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/167897e3-9bb6-42c5-b284-4ef07c397649)
 1. back ... I need to explain once more?
-2. I suppose you got it ...
-* Once the virtual device is created, it will go automatically to the page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-capability-device-page)
-3. Choose a class for your device
-* By default, it use the zone from which you started the Wizard
-* If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
-4. Pick one device class ...
-* All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
-* The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
-* If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
-* Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
+2. Choose a zone/class for your device
+* Zone
+* * By default, it use the zone from which you started the Wizard
+* * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
+* Class
+* * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
+* * The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
+* * If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
+* * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
+3. Just an overview of the possible class to choose from
+4. Apply the modification(s)
+* It will reload the configuration and go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
 
 # Edit virtual device page
 This one is going to be complicated to explain, sit down, breath, ... :)
 
 It starts all the same as the page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
+> You can modify the name, zone (if bearer token is set ..) and class of the virtual device!
+But you can also add and modify capabilities!
+> Hint: the edit capability page allows to delete a capability!
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/1093ac8c-8e98-411b-835a-f6d81839e706)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/158eedfb-b5fd-4066-86ef-c9f639937e7f)
+1. back ... I need to explain once more?
+2. Choose a zone/class for your device
+* Zone
+* * By default, it use the zone from which you started the Wizard
+* * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
+* Class
+* * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
+* * The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
+* * If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
+* * Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
+3. Just an overview of the possible class to choose from
+4. Apply the modification(s)
+* It will reload the configuration and go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
+5. Go to page New capability
+* Allows to add a new capability
+6. Details of an existing capability
+7. Go to page Edit capability
+* Allows to edit the capability
 
-# New capability device page
+# New capability page
 
-# Edit capability device page
+# Edit capability page
 
 # Field format validation
 Only the unusual constraints are listed here. I'm not going to teach you the format of an IP address!
