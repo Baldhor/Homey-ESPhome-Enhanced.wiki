@@ -47,6 +47,17 @@ It's where you really start to manage your configuration and all your virtual de
 * The starting point to check the details of a virtual device, modify or delete it!
 
 # Manage your physical devices page
+This page help you manage your physical devices.
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/a3cb217f-2ae4-4197-a0c2-9f386b7fdeb0)
+1. Go back to page [Main](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page)
+* It will force reload your configuration, but the 'new' physical devices will not be lost
+2. The name of your physical device
+* It makes it easier once you have a long list to recognize them
+3. The state of your physical device
+* Only show a limited amount of information to keep the list 'small'
+4. Go to page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page)
+* Hint: edit!
 
 # New physical device page
 
