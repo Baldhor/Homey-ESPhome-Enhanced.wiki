@@ -87,6 +87,8 @@ This page help you modify your physical device: name, ip address, port, encrypti
 * Your modification(s) will be applied, the configuration reloaded, and go back to page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
 > If there are an error, a popup will warn you, and the page will not move ... try again?
 
+Wonder about field format? Ref to Field format validation
+
 # New virtual device page
 
 # Edit virtual device page
@@ -95,5 +97,5 @@ This page help you modify your physical device: name, ip address, port, encrypti
 
 # Edit capability device page
 
-
+# Field format validation
 
