@@ -7,10 +7,14 @@ Using this solution, the logs can be seen by all users.
 
 > console.re will de disabled automatically after 2 days of continious use
 
+<br/>
+
 # About confidentiality
 Yes, logs can contains personnal data (ip address, and so on, ...) so it should not be activated constantly, but only for investigations!
 ConsoleRe include a "channel", your app publish on the channel you decide.
 However anyone can access your channel (they just need to find it ...) => it's a public server!
+
+<br/>
 
 # Configuration
 In the app settings, you can enable/disabled consolere.
@@ -19,8 +23,12 @@ To activate it, you *must* configure a channel (preferably unique :)).
 => the setting page show you the link to access consolre.re on your channel: console.re/\<channel>
 => just open it in a large enough screen (computer :))
 
+<br/>
+
 # Setting screen
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/32907128-3ef7-4f76-aa58-b2cd2e8d2eed)
+
+<br/>
 
 # Console.re sample
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/de1f175f-bd9b-47f2-8fca-b0867166358d)
