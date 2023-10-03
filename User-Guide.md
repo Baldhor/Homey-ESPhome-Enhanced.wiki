@@ -102,7 +102,7 @@ As a first step, you need to give it a name, a zone and a class!
 1. back ... I need to explain once more?
 2. Choose a zone/class for your device
 * Zone
-* * By default, it use the zone from which you started the Wizard
+ * By default, it use the zone from which you started the Wizard
 * * If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
 * Class
 * * All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
