@@ -62,8 +62,7 @@ For exemple, an external temperature sensor which you want to appear in several 
 <br/>
 
 ## One to Many
-You could also wants a device to resume the temperature of all your house.
-So you expect in a select device to have access to the tempature of all your devices.
+You could also wants a device to summarize the temperatures of all your house.
 
 3rd conclusion:
 * A "home automation" device should not be limited to a single "real world" device
@@ -74,7 +73,8 @@ So you expect in a select device to have access to the tempature of all your dev
 
 ## Many to Many
 In short, who the hell in this world decided how the users should handle their own home!
-Bring back freedom to peoples!
+
+**Bring back freedom to peoples!**
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/43521d61-0f25-4554-b14a-ff5de316f2ce)
 
@@ -102,7 +102,7 @@ In the design of the ESPhome for Homey application, we consider a native capabil
 Each native capability has its own characteristics (defined by the ESPhome device itself), organized in the application as "configs" and "constraints".
 In the ESPhome for Homey application, you can overwrite some of them (but not all ... at least for now).
 
-Have fun exploring the possibilities.
+Have fun exploring the possibilities, and go read the [user guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide) to undertstand how it works!
 
 <br/>
 
