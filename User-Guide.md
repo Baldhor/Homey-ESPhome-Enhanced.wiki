@@ -91,6 +91,20 @@ This page help you modify your physical device: name, ip address, port, encrypti
 Wonder about field format? Refer to [Field format validation](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#field-format-validation)
 
 # New virtual device page
+New virtual device page ... I think you got the point, right?
+As a first step, you need to give it a name, a zone and a class!
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/167897e3-9bb6-42c5-b284-4ef07c397649)
+1. back ... I need to explain once more?
+2. I suppose you got it ...
+3. Choose a class for your device
+* By default, it use the zone from which you started the Wizard
+* If you input your bearer token in the [Main page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page), you will be able to pick a zone from a list
+4. Pick one device class ...
+* All I can say is that my 'cover' were not recognized correctly by Google Home until I set the class 'blinds'
+* The documentation from Athom BV is very limited: https://apps-sdk-v3.developer.homey.app/tutorial-device-classes.html
+* If you understand all the hidden secrets of each class, please write a wiki ... **and send me the link!**
+* Otherwise, be logical and/or test them all one by one => the Wizard make it easy, enjoy!
 
 # Edit virtual device page
 
