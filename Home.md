@@ -116,7 +116,7 @@ Have fun exploring the possibilities, and go read the [user guide](https://githu
 * * Add, modify and delete a capability, including:
 * * * Name, Zone and Class of a virtual device
 * * * Which native capability is matched: you can change it, and even pick one of another physical device
-* * * Modify characteristics of a capability: 
+* * * Modify characteristics of a capability
 * Modify a physical device
 * * Name, IP address, Port, Encryption key and Password
 
