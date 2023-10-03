@@ -54,7 +54,7 @@ You could also have a device which provide a relevant information for every othe
 For exemple, an external temperature sensor which you want to appear in several room of your home (front garden, back garden, ... whatever).
 
 2nd conclusion:
-* A real world device could be matched with many "home autoamtion" device **for the same capability**
+* A real world device could be matched with many "home automation" device **for the same capability**
 * In other words: You may want to use the same button in several rooms
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/00d0058a-5534-44e8-9b58-dc105f31ca52)
