@@ -21,8 +21,10 @@ Only the unusual constraints are listed here.
 > I'm not going to teach you the format of an IP address!
 * Physical device NAME:
     * Start by a letter
-    * Can include uppoer case, lower case, number and space
+    * Can include upper case, lower case, number and space
     * No special characters like '-', '/', '_', ...
+* Virtual device NAME:
+    * same as physical device name
 * Encryption key:
     * Refer to ESPhome documentation: https://esphome.io/components/api.html
 
