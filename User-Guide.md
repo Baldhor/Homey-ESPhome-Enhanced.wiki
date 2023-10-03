@@ -18,7 +18,7 @@ This is the main page which open when you start the Wizard.
 1. Those advices only appear after migration from the old Wizard to the new one
 * New users will not experience them
 * Old users need to rename all their physical devices to get ride of it
-> They have been named 'migrated\<n\>' during the migration...
+> They have been named 'migrated\<n\>' during the migration from the old Wizard ...
 2. Link to this Wiki
 3. Go to page [Manage your virtual devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-virtual-devices-page)
 * Hint: manage!
