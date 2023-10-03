@@ -21,9 +21,9 @@ It loads all your configuration, so it can takes a few seconds to appear.
 4. Go to page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
 * Hint: manage!
 5. Simple shortcut to page [New physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-physical-device-page)
-* It allow you to quickly *connect to a new physical device*
+* It allow you to quickly **connect to a new physical device**
 6. Simple shortcut to page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
-* It allow you to quickly *add a new virtual device*
+* It allow you to quickly **add a new virtual device**
 7. See [bearer token limitations](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations) chapter
 
 # Manage your virtual devices page
@@ -31,15 +31,16 @@ This page summarize your physical devices and virtual devices.
 It's where you really start to manage your configuration and all your virtual devices.
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/12db6c5b-4c79-4b76-a96d-99c7394f15d3)
+> Yes I know, the 'available' are not aligned ... I'm not a CSS expert sorry :)
 1. Go back to page [Main](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page)
 * It will force reload your configuration, but the 'new' physical devices will not be lost
 2. Go to page [New physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-physical-device-page)
-* It allow you to quickly *connect to a new physical device*
+* It allow you to quickly **connect to a new physical device**
 3. Current list and state of your ESPhome physical devices
 * If a physical device is unavailable, you should go repair it through the page [Manage your virtual devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-virtual-devices-page)
 * If a physical device is 'new' (unused), the Wizard will forget about it when you close the Wizard
 4. Go to page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
-* It allow you to quickly *add a new virtual device*
+* It allow you to quickly **add a new virtual device**
 5. Current list and state of your virtual devices
 * Only show a limited amount of information to keep the list 'small'
 6. Go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
