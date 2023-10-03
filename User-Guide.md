@@ -15,11 +15,11 @@ It loads all your configuration, so it can takes a few seconds to appear.
 * New users will not experience them
 * Old users need to rename all their physical devices: they have been named 'migrated<n>' during the migration
 2. Link to this Wiki
-3. See page 'Manage your virtual devices': #manage-your-virtual-devices-page
-4. See page 'Manage your physical devices'
-5. Simple shortcut to page 'New physical device'
-6. Simple shortcut to page 'New virtual device'
-7. See bearer token chapter: https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations
+3. See page [Manage your virtual devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-virtual-devices-page)
+4. See page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
+5. Simple shortcut to page [New physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-physical-device-page)
+6. Simple shortcut to page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
+7. See [bearer token limitations](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations) chapter
 
 # 'Manage your virtual devices' page
 
