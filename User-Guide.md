@@ -87,7 +87,7 @@ This page help you modify your physical device: name, ip address, port, encrypti
 * Your modification(s) will be applied, the configuration reloaded, and go back to page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
 > If there are an error, a popup will warn you, and the page will not move ... try again?
 
-Wonder about field format? Ref to Field format validation
+Wonder about field format? Refer to [Field format validation](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#field-format-validation)
 
 # New virtual device page
 
@@ -98,4 +98,10 @@ Wonder about field format? Ref to Field format validation
 # Edit capability device page
 
 # Field format validation
-
+Only the unusual constraints are listed here. I'm not going to teach you the format of an IP address!
+* Physical device NAME:
+* * Start by a letter
+* * Can include uppoer case, lower case, number and space
+* * No special characters like '-', '/', '_', ...
+* Encryption key:
+* * Refer to ESPhome documentation: https://esphome.io/components/api.html
