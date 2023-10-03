@@ -2,6 +2,8 @@
 All screen captures are based on a web browser, but it apply to your phone Homey application too.
 The Wizard session can sometimes abruptly 'break', that's because Homey handle a 'timeout' ...
 
+Everytime the configuration is loaded / reloaded, it can take a few seconds (usually 5).
+
 # Access the Wizard
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/760b2ff2-5481-4c96-80f0-f6af09115058)
 
@@ -9,7 +11,8 @@ The Wizard session can sometimes abruptly 'break', that's because Homey handle a
 
 # Main page
 This is the main page which open when you start the Wizard.
-It loads all your configuration, so it can takes a few seconds to appear.
+* It loads all your configuration, so it can takes a few seconds to appear
+* The first time, it also loads all the HTML, javascript and so on, so it can be long ...  (up to 10/15 seconds)
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/99eddf71-3be2-4e2c-acdc-7e40de6085f5)
 1. Those advices only appear after migration from the old Wizard to the new one
@@ -62,6 +65,21 @@ This page help you manage your physical devices.
 # New physical device page
 
 # Edit physical device page
+This page help you modify your physical device: name, ip address, port, encryption key and password can all be modified!
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/e994585e-7e9d-4299-a759-4432f586e041)
+1. Go back to page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
+* If there are unapplied modification(s), a popup will ask you to confirm
+2. The details of the physical devices, with the fields you can modify
+* Grey bounded fields are editable
+* Red bounded fields are invalid
+3. The error and warning messages
+* Red message(s) means there are an invalid field (red bounded), you need to fix the issue
+* Orange message(s) are a warning: in this capture, it's a security advice, you can ignore it or not (it's YOUR responsability)
+4. Apply your modification(s)
+* Actually, this link will not appear if there are an error message (ie. a red bounded field!), I modified manually the capture to make it appear
+* Your modification(s) will be applied, the configuration reloaded, and go back to page [Manage your physical devices](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page)
+> If there are an error, a popup will warn you, and the page will not move ... try again?
 
 # New virtual device page
 
