@@ -142,7 +142,7 @@ The functionnalities concerned are:
 You can retrieve your token from a web browser (you cannot from the Homey app on your phone):
 * Access "My Homey" web interface through a browser: https://my.homey.app/
 * Connect to your Homey
-* Start the "ESPhome Wizard": _It can be accessed through the '+' (Add a device) from any zone_
+* Start the "ESPhome Wizard": _It can be accessed through the '+' (Add a device) from any zone_ (refer to the [user guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#access-the-wizard))
 * Open the developper tool (usually F12)
 * Go to the network tab
 * Select any "emit" calls
