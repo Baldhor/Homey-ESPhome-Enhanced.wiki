@@ -21,7 +21,7 @@ Few weeks later, I end up owner of the app on the Homey store, and so I released
 ESPhome application come with a "Wizard" driver, it is difficult to compare it with other "standard" drivers!
 It allows you to manage all your ESPhome device within a single interface.
 
-> It can be accessed through the '+' (Add a device) from any zone
+> It can be accessed through the '+' (Add a device) from any zone, go check out the [User Guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide)
 
 <br/>
 
