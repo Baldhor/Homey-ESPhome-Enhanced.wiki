@@ -138,7 +138,9 @@ The functionnalities concerned are:
 
 > You can do all those from the standard Homey interface, so no big deal here.
 
+<br/>
 
+## How to retrieve YOUR bearer token
 You can retrieve your token from a web browser (you cannot from the Homey app on your phone):
 * Access "My Homey" web interface through a browser: https://my.homey.app/
 * Connect to your Homey
