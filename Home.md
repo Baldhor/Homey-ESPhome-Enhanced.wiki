@@ -102,7 +102,7 @@ In the design of the ESPhome for Homey application, we consider a native capabil
 Each native capability has its own characteristics (defined by the ESPhome device itself), organized in the application as "configs" and "constraints".
 In the ESPhome for Homey application, you can overwrite some of them (but not all ... at least for now).
 
-Have fun exploring the possibilities, and go read the [user guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide) to undertstand how it works!
+Have fun exploring the possibilities, and go read the [User Guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide) to undertstand how it works!
 
 <br/>
 
