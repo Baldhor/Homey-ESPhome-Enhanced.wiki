@@ -11,7 +11,7 @@ Few weeks later, I end up owner of the app on the Homey store, and so I released
 <br/>
 
 # DISCLAIMER
-1. This chapter include a lot of information and screenshot which may not be up to date!
+1. This chapter include a lot of informations and screenshots which may not be up to date!
    While I will try my best to keep them relevant, open a documentation issue if you find any misleading information.
 2. The bearer token functionnality (constraint) is explained in its own chapter below
 
