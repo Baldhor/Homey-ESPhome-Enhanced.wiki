@@ -11,8 +11,16 @@ Using this solution, the logs can be seen by all users.
 
 # About confidentiality
 Yes, logs can contains personnal data (ip address, and so on, ...) so it should not be activated constantly, but only for investigations!
-ConsoleRe include a "channel", your app publish on the channel you decide.
-However anyone can access your channel (they just need to find it ...) => it's a public server!
+
+When you activate the console.re functionnality, the application will publish ALL your logs to console.re on a channel you configured!
+
+console.re is a "public" web site, anyone can access your logs, if them find your channel!
+> Try to make YOUR channel unique and not obvious => avoid console.re/Baldhor :)
+
+That said, the following informations are filtered out from te logs **BEFORE** sending them to console.re:
+- password
+- encryptionKey
+- bearerToken
 
 <br/>
 
