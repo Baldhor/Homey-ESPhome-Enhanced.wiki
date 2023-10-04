@@ -107,18 +107,18 @@ Have fun exploring the possibilities, and go read the [User Guide](https://githu
 <br/>
 
 # Functionnalities of the ESPhome for Homey "Wizard"
-/!\ Refer to bearer token chapter for some limitations
+/!\ Refer to [bearer token limitations](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations) for some constraints
 
 * Connect to a new physical device:
-* * Using IP address and Port
-* * Encryption key and password are supported (encryption key is recommended)
+    * Using IP address and Port
+    * Encryption key and password are supported (encryption key is recommended)
 * Create a new virtual device
-* * Add, modify and delete a capability, including:
-* * * Name, Zone and Class of a virtual device
-* * * Which native capability is matched: you can change it, and even pick one of another physical device
-* * * Modify characteristics of a capability
+    * Add, modify and delete a capability, including:
+        * Name, Zone and Class of a virtual device
+        * Which native capability is matched: you can change it, and even pick one of another physical device
+        * Modify characteristics of a capability
 * Modify a physical device
-* * Name, IP address, Port, Encryption key and Password
+    * Name, IP address, Port, Encryption key and Password
 
 <br/>
 
