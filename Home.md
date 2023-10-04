@@ -150,3 +150,11 @@ You can retrieve your token from a web browser (you cannot from the Homey app on
 6. Select any "emit" calls in the network tab
 7. Find the bearer token (in the exemple below, it starts with 0572 and ends with 88ac)
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/521ebdac-4788-458a-9ee0-b2aa8e39fa79)
+
+## Disclaimer / Rant
+In the ESPhome for Homey application, your bearer token is not shared with anyone, the application use it locally because Athom BV (manufacturer of Homey) is not capabable to design consistent SDK and API ...
+I (Baldhor) do not have any access to your bearer token, and it is filtered off from console.re logs!
+
+Hopefully some days, Athom BV (developpers) will understand how much time peoples (like me) building applications for Homey waste time, maybe that day they will start to be consistent ...
+
+/rant off
