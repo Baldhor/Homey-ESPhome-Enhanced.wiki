@@ -27,16 +27,17 @@ In my opinion, those are the most important to protect, nobody care about your I
 <br/>
 
 # Configuration
-In the app settings, you can enable/disabled consolere.
-To activate it, you *must* configure a channel (preferably unique :)).
+In the ESPhome application settings, you can enable or disabled console.re.
 
-=> the setting page show you the link to access consolre.re on your channel: console.re/\<channel>
-=> just open it in a large enough screen (computer :))
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/f30474a3-0c57-43b9-b904-347141d799c3)
 
-<br/>
+To activate it, you *must* configure a channel
+> Try to make YOUR channel unique and not obvious => avoid console.re/Baldhor :)
 
-# Setting screen
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/32907128-3ef7-4f76-aa58-b2cd2e8d2eed)
+The setting page show you the link to access consolre.re on your channel: console.re/\<channel>
+> Just open it in a large enough screen (computer :))
+
+Remark: Yes, the interface is ugly, it use the style from Athom BV (manufacturer of Homey), go blame them :) Maybe when I'm bored I will update it using the same style as the Wizard ...
 
 <br/>
 
