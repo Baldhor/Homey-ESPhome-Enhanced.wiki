@@ -142,11 +142,11 @@ The functionnalities concerned are:
 
 ## How to retrieve YOUR bearer token
 You can retrieve your token from a web browser (you cannot from the Homey app on your phone):
-* Access "My Homey" web interface through a browser: https://my.homey.app/
-* Connect to your Homey
-* Start the "ESPhome Wizard": _It can be accessed through the '+' (Add a device) from any zone_ (refer to the [User Guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#access-the-wizard))
-* Open the developper tool (usually F12)
-* Go to the network tab
-* Select any "emit" calls
-* Find the bearer token (in the exemple below, it starts with 0572 and ends with 88ac)
+1. Access "My Homey" web interface through a browser: https://my.homey.app/
+2. Connect to your Homey
+3. Open the developper tool (usually F12)
+4. Go to the network tab
+5. Start the "ESPhome Wizard": _It can be accessed through the '+' (Add a device) from any zone_ (refer to the [User Guide](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#access-the-wizard))
+6. Select any "emit" calls in the network tab
+7. Find the bearer token (in the exemple below, it starts with 0572 and ends with 88ac)
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/521ebdac-4788-458a-9ee0-b2aa8e39fa79)
