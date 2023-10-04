@@ -1,10 +1,9 @@
 # What is consoleRe
 ConsoleRe is a web application available for free which allows to collect and watch logs as they go.
-By default, the only way to acces the logs of a Homey application is to run the app in dev mode using homey app run command from the cli.
-Using this solution, the logs can be seen by all users.
 
-**Usage of console.re is for private use, do not keep the functionnality enabled if you do not need it!**
+By default, the only way to acceSs the logs of a Homey application is to [run it in "developper mode" using "homey app run" command from the cli](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/How-to-run-the-app-from-command-line).
 
+**Usage of console.re is for **private** and **occasionnal** use, do not keep the functionnality enabled if you do not need it!**
 > console.re will de disabled automatically after 2 days of continious use
 
 <br/>
@@ -21,6 +20,9 @@ That said, the following informations are filtered out from te logs **BEFORE** s
 - password
 - encryptionKey
 - bearerToken
+
+In my opinion, those are the most important to protect, nobody care about your IP address and port, or whatever
+> Do not hesitate to open an issue to argue if you think something else should be filtered out!
 
 <br/>
 
