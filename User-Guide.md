@@ -14,7 +14,7 @@ The principles are described in the page [Edit physical device](https://github.c
 
 <br/>
 
-# Field format validation
+## Field format validation
 All input fields include constraints (format, required or not, ...).
 
 Only the unusual constraints are listed here.
