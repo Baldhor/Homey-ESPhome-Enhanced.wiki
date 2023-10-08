@@ -1,0 +1,87 @@
+# Concept
+To understand the concept of ESPhome custom capabilities, you need to understand a few things, and constraints!
+
+# Disclaimer
+Athom BV (distributor of Homey) can sometimes be annoying to be honest ...
+They made the possibility to have several times "most" of the capabilities (see below), but they "forgot" to allow filtering on them.
+The results is that the custom capabilities trigger, condition and action cards will appear even if you don't use them!
+
+> That's just a visual pollution, but it's still annoying
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/73eee949-b17d-4f6b-9dbb-27cd8d0bedee)
+
+> In the above screen capture, the last two should not appear, as the concerned capability doesn't exist on this device.
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/7c9502a3-1e71-4ccc-a105-543b34145198)
+
+> As you can see, it doesn't propose any "capability" to choose from.
+
+# Index and Title
+When a capability is used several times, to distinguish each of them, Homey use an "index" => unique capability identifier
+
+Let's say the capability "measure_temperature" is used twice in the **same** device.
+By default, they will be indexed as follow:
+- measure_temperature
+- measure_temperature.2
+> Note the ".2" suffix, it's important!
+
+Actuallly, in Homey, the index can be a "name" instead of a number!
+
+In ESPhome for Homey Wizard, you can set an index for all the capabilities, even if you use it only once.
+As such, the capability could be:
+- measure_temperature.indoor
+- measure_temperature.outdoor
+
+It can be very practical from programming point of view.
+But from "user" point of view, it's still meaningless ...
+> In Homey, the name of the capability will be based on the capability "type" (ie. measure_capability).
+> You will end up with a lot "Temperature" capabilities, which is disturbing!
+
+**And that's where "title" come to help**
+In ESPhome for Homey application, you can also specify a title for each capabilities!
+
+It will make it easier to distinguish the capabilities from each others from a "user" point of view.
+
+# Custom capabilities and Index
+> Seriously Baldhor, why you annoy us with such concept!?
+Trust me, if I could avoid it, I would ...
+
+Homey only handle "device" level cards (trigger, condition and action), the "capability" level need to be handled at execution time.
+At least that's true for "custom" cards, Homey itself is cheating for their own cards!
+
+The end result is that all the custom cards will ask you to select the concerned capability:
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/40b011ce-39d8-409f-96a2-b9fbd35e35b8)
+
+> This selection will ask you to select a capability by "title", so you should always set one in the Wizard
+
+> Maybe I should make it mandatory ...
+
+# esphome_text
+**Those cards allows to input the "value" (no constraints).**
+
+Trigger cards:
+- esphome_text_changed: new value is available as a token
+- esphome_text_changed_to: trigger only if new value is (or isn't) the one expected
+
+Condition cards:
+- esphome_text_condition: check if the current value match the condition
+
+Action cards:
+- _none_
+
+# esphome_select
+**Those cards allows to select the "value" from a list.**
+
+Trigger cards:
+- esphome_select_changed: new value is available as a token
+- esphome_select_changed_to: trigger only if new value is (or isn't) the one expected
+
+Condition cards:
+- esphome_select_condition: check if the current value match the condition
+
+Action cards:
+- esphome_select_setvalue: _not yet implemented_ modify the current value
+
+# General notes
+1. I'm currently unsure if a modifiable "esphome_text" capability is necessary, but if needed I can add it (compared to esphome_select, it's easy ...) => esphome_text_modifiable?
