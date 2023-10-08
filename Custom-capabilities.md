@@ -60,27 +60,41 @@ The end result is that all the custom cards will ask you to select the concerned
 # esphome_text
 **Those cards allows to input the "value" (no constraints).**
 
-Trigger cards:
+### Trigger cards:
 - esphome_text_changed: new value is available as a token
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/241ffee1-8179-4bf9-b55c-87193ac8c990)
+
 - esphome_text_changed_to: trigger only if new value is (or isn't) the one expected
 
-Condition cards:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/90546302-a821-47f3-9a76-cd52aabda9b4)
+
+### Condition cards:
 - esphome_text_condition: check if the current value match the condition
 
-Action cards:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/099dd391-2def-40bf-847b-c221a084713c)
+
+### Action cards:
 - _none_
 
 # esphome_select
 **Those cards allows to select the "value" from a list.**
 
-Trigger cards:
+### Trigger cards:
 - esphome_select_changed: new value is available as a token
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/d8a14e71-3a47-4d6a-9ab9-927c051cc4f7)
+
 - esphome_select_changed_to: trigger only if new value is (or isn't) the one expected
 
-Condition cards:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3d14e1dd-a80c-43a6-b70f-2511504dfbd0)
+
+### Condition cards:
 - esphome_select_condition: check if the current value match the condition
 
-Action cards:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/0a04d734-6d03-4ca3-8142-119eb25ba7b1)
+
+### Action cards:
 - esphome_select_setvalue: _not yet implemented_ modify the current value
 
 # General notes
