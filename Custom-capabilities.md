@@ -59,6 +59,8 @@ The end result is that all the custom cards will ask you to select the concerned
 
 # esphome_text
 **Those cards allows to input the "value" (no constraints).**
+Usage:
+- Use it if the values are pure text and cannot be modified
 
 ### Trigger cards:
 - esphome_text_changed: new value is available as a token
@@ -79,6 +81,8 @@ The end result is that all the custom cards will ask you to select the concerned
 
 # esphome_select
 **Those cards allows to select the "value" from a list.**
+Usage:
+- Use it if the values are defined (ie. list of value)
 
 ### Trigger cards:
 - esphome_select_changed: new value is available as a token
