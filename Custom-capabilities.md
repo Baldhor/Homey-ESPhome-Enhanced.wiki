@@ -99,7 +99,9 @@ Usage:
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/0a04d734-6d03-4ca3-8142-119eb25ba7b1)
 
 ### Action cards:
-- esphome_select_setvalue: _not yet implemented_ modify the current value
+- esphome_select_setvalue: modify the current value
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/936cfacb-beb2-4303-82e2-ca28bb532590)
 
 # General notes
 1. I'm currently unsure if a modifiable "esphome_text" capability is necessary, but if needed I can add it (compared to esphome_select, it's easy ...) => esphome_text_modifiable?
