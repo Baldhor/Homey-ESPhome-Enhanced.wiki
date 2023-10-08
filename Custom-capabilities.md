@@ -1,6 +1,8 @@
 # Concept
 To understand the concept of ESPhome custom capabilities, you need to understand a few things, and constraints!
 
+<br/>
+
 ### Disclaimer
 Athom BV (distributor of Homey) can sometimes be annoying to be honest ...
 They made the possibility to have several times "most" of the capabilities (see below), but they "forgot" to allow filtering on them.
@@ -15,6 +17,8 @@ The results is that the custom capabilities trigger, condition and action cards 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/7c9502a3-1e71-4ccc-a105-543b34145198)
 
 > As you can see, it doesn't propose any "capability" to choose from.
+
+<br/>
 
 ### Index and Title
 When a capability is used several times, to distinguish each of them, Homey use an "index" => unique capability identifier
@@ -42,6 +46,8 @@ In ESPhome for Homey application, you can also specify a title for each capabili
 
 It will make it easier to distinguish the capabilities from each others from a "user" point of view.
 
+<br/>
+
 ### Custom capabilities and Index
 > Seriously Baldhor, why you annoy us with such concept!?
 Trust me, if I could avoid it, I would ...
@@ -56,6 +62,8 @@ The end result is that all the custom cards will ask you to select the concerned
 > This selection will ask you to select a capability by "title", so you should always set one in the Wizard
 
 > Maybe I should make it mandatory ...
+
+<br/>
 
 ### However, Index is important!
 Let's say you have a device which can be set to have a min temperature, a max temperature, and report a current temperature!
@@ -87,10 +95,14 @@ And you will obtain, 2 nice thermostat in your device, one for min, and one for 
 You still need to set some title to make it nice :)
 > But the key point in this use case was to use index to match measure_temperature and target_temperature together!
 
+<br/>
+
 # esphome_text
 **Those cards allows to input the "value" (no constraints).**
 Usage:
 - Use it if the values are pure text and cannot be modified
+
+<br/>
 
 ### Trigger cards:
 - esphome_text_changed: new value is available as a token
@@ -101,18 +113,26 @@ Usage:
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/90546302-a821-47f3-9a76-cd52aabda9b4)
 
+<br/>
+
 ### Condition cards:
 - esphome_text_condition: check if the current value match the condition
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/099dd391-2def-40bf-847b-c221a084713c)
 
+<br/>
+
 ### Action cards:
 - _none_
+
+<br/>
 
 # esphome_select
 **Those cards allows to select the "value" from a list.**
 Usage:
 - Use it if the values are defined (ie. list of value)
+
+<br/>
 
 ### Trigger cards:
 - esphome_select_changed: new value is available as a token
@@ -123,15 +143,21 @@ Usage:
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3d14e1dd-a80c-43a6-b70f-2511504dfbd0)
 
+<br/>
+
 ### Condition cards:
 - esphome_select_condition: check if the current value match the condition
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/0a04d734-6d03-4ca3-8142-119eb25ba7b1)
 
+<br/>
+
 ### Action cards:
 - esphome_select_setvalue: modify the current value
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/936cfacb-beb2-4303-82e2-ca28bb532590)
+
+<br/>
 
 # General notes
 1. I'm currently unsure if a modifiable "esphome_text" capability is necessary, but if needed I can add it (compared to esphome_select, it's easy ...) => esphome_text_modifiable?
