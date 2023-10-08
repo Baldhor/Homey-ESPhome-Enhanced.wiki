@@ -57,6 +57,36 @@ The end result is that all the custom cards will ask you to select the concerned
 
 > Maybe I should make it mandatory ...
 
+### However, Index is important!
+Let's say you have a device which can be set to have a min temperature, a max temperature, and report a current temperature!
+You would expect to have all three inside the same UI component?
+
+... let me laugh a little ...
+
+Athom BV decided that the thermostat ui component will report a current temperature and a target temperature:
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/81b02978-1bbf-4993-8b89-ad33821a1617)
+
+So in practice, to solve your need, you probably would do something like this:
+1. Make the native capability "current temperature" match with "measure_temperature"
+2. Make the native capability "current temperature" match with "measure_temperature" => Yes a second "measure_temperature"!
+> Let's talk about how Index will be important just after
+3. Make the native capability "min temperature" match with "target_temperature"
+3. Make the native capability "max temperature" match with "target_temperature" => Yes a second "target_temperature"
+
+I think you got the point, to make "one" measure_temperature and "one" target_temperature appear on the same thermostat UI component, they must have the same "index".
+So actually, what you want is:
+- measure_temperature.min
+- target_temperature.min
+- measure_temperature.max
+- tartget_temperature.max
+
+And you will obtain, 2 nice thermostat in your device, one for min, and one for max.
+> both will indicate the current temperature!
+
+You still need to set some title to make it nice :)
+> But the key point in this use case was to use index to match measure_temperature and target_temperature together!
+
 # esphome_text
 **Those cards allows to input the "value" (no constraints).**
 Usage:
