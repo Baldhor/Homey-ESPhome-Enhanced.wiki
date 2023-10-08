@@ -1,7 +1,7 @@
 # Concept
 To understand the concept of ESPhome custom capabilities, you need to understand a few things, and constraints!
 
-# Disclaimer
+### Disclaimer
 Athom BV (distributor of Homey) can sometimes be annoying to be honest ...
 They made the possibility to have several times "most" of the capabilities (see below), but they "forgot" to allow filtering on them.
 The results is that the custom capabilities trigger, condition and action cards will appear even if you don't use them!
@@ -16,7 +16,7 @@ The results is that the custom capabilities trigger, condition and action cards 
 
 > As you can see, it doesn't propose any "capability" to choose from.
 
-# Index and Title
+### Index and Title
 When a capability is used several times, to distinguish each of them, Homey use an "index" => unique capability identifier
 
 Let's say the capability "measure_temperature" is used twice in the **same** device.
@@ -42,7 +42,7 @@ In ESPhome for Homey application, you can also specify a title for each capabili
 
 It will make it easier to distinguish the capabilities from each others from a "user" point of view.
 
-# Custom capabilities and Index
+### Custom capabilities and Index
 > Seriously Baldhor, why you annoy us with such concept!?
 Trust me, if I could avoid it, I would ...
 
