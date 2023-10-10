@@ -98,6 +98,7 @@ This page help you manage your physical devices.
 * Hint: edit!
 5. Collect debug info for further investigation
 * It will collect lot of information and make them appear in a text area (see point 6)
+> Passwords and Encryption key are filtered, so don't be worried!
 6. The collected debug info
 * You can copy the whole field and join it in an issue so I can "fix it" :)
 > It will appear only after you clicked a link as described in step 5
