@@ -3,6 +3,12 @@ To understand the concept of ESPhome custom capabilities, you need to understand
 
 <br/>
 
+### Reminder
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/b7fa319f-2bcf-4f5a-9fad-9cd31032f0e7)
+> Picture taken from [Homey Apps SDK](https://apps.developer.homey.app/the-basics/flow)
+
+<br/>
+
 ### Disclaimer
 Athom BV (distributor of Homey) can sometimes be annoying to be honest ...
 They made the possibility to have several times "most" of the capabilities (see below), but they "forgot" to allow filtering on them.
