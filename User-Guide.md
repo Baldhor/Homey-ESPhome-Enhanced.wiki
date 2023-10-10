@@ -103,7 +103,7 @@ This page help you manage your physical devices.
 * You can copy the whole field and join it in an issue so I can "fix it" :)
 > It will appear only after you clicked a link as described in step 5
 
-> No, it cannot be copied directly to the clipboard, Athom BV made it forbidden (or at least not authorized)
+> No, it cannot be copied directly to the clipboard, Athom BV made it forbidden (or at least didn't authorize it)
 
 > So you need to select and copy the value yourself
 
