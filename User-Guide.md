@@ -97,10 +97,12 @@ This page help you manage your physical devices.
 4. Go to page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page)
 * Hint: edit!
 5. Collect debug info for further investigation
-* It will copy lot of information and make them appear in a text area (see point 6)
+* It will collect lot of information and make them appear in a text area (see point 6)
 6. The collected debug info
 * You can copy the whole field and join it in an issue so I can "fix it" :)
+> It will appear only after you clicked a link as described in step 5
 > No, it cannot be copied directly to the clipboard, Athom BV made it forbidden (or at least not authorized)
+> So you need to select and copy the value yourself
 
 <br/>
 
