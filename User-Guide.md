@@ -87,7 +87,7 @@ It's where you really start to manage your configuration and all your virtual de
 # Manage your physical devices page
 This page help you manage your physical devices.
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/a3cb217f-2ae4-4197-a0c2-9f386b7fdeb0)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/55c9f2bc-5012-4f65-859b-216504d1a5df)
 1. Go back to page [Main](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page)
 * It will force reload your configuration, but the 'new' physical devices will not be lost
 2. The name of your physical device
@@ -96,6 +96,11 @@ This page help you manage your physical devices.
 * Only show a limited amount of information to keep the list 'small'
 4. Go to page [Edit physical device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-physical-device-page)
 * Hint: edit!
+5. Collect debug info for further investigation
+* It will copy lot of information and make them appear in a text area (see point 6)
+6. The collected debug info
+* You can copy the whole field and join it in an issue so I can "fix it" :)
+> No, it cannot be copied directly to the clipboard, Athom BV made it forbidden (or at least not authorized)
 
 <br/>
 
