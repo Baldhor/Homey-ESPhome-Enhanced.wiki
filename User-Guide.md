@@ -194,7 +194,7 @@ But you can also add and modify capabilities!
 # New capability page
 This one is going to be complicated to explain, sit down, breath, ... :)
 
-In the first place you need to select a native capability from a physical device, then you will be able to match it to a capability from Homey (either standard or custom).
+In the first place you need to **select a native capability from a physical device**, then you will be able to match it to a capability from Homey (either standard or custom).
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/dda0a110-20b8-4ea9-968c-cc248c4009db)
 1. back ... I need to explain once more?
@@ -209,7 +209,7 @@ In the first place you need to select a native capability from a physical device
 
 <br>
 
-Once a physical device and a native capability has been selected, the page will be updated:
+**Once a physical device and a native capability is selected**, the page will be updated:
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/ba772cca-46e4-4993-845d-4d5a18245279)
 1. You can modify the selected physical device and native capability anytime
 > It will update dynamically the page based on the new selection
@@ -230,7 +230,7 @@ Once a physical device and a native capability has been selected, the page will 
 
 <br/>
 
-Once a capability is selected, the page will update once more:
+**Once a capability is selected**, the page will update once more:
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/2f357272-78ec-4118-8b1b-163887ab81cb)
 1. You can modify the selected capability anytime
 > It will update dynamically the page based on the new selection
