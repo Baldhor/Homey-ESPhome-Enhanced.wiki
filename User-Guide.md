@@ -192,7 +192,7 @@ But you can also add and modify capabilities!
 <br/>
 
 # New capability page
-This one is going to be complicated to explain, sit down, breath, ... :)
+_This one is going to be complicated to explain, sit down, breath, ... :)_
 
 In the first place you need to **select a native capability from a physical device**, then you will be able to match it to a capability from Homey (either standard or custom).
 
@@ -245,6 +245,12 @@ In the first place you need to **select a native capability from a physical devi
 3. Index: refer to [Custom capabilities](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/Custom-capabilities)
 4. Other options: refer to [Capability options](https://apps.developer.homey.app/the-basics/devices/capabilities#capability-options)
 
+**Don't forget to press the apply link at the end :)**
+
 <br>
 
 # Edit capability page
+Refer to [New capability page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-capability-page)
+It's all the same, but the physical device, native capability, capability and all the options are already initialized :)
+
+**Don't forget to press the apply link at the end :)**
