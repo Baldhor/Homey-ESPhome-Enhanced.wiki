@@ -164,8 +164,6 @@ As a first step, you need to give it a name, a zone and a class!
 <br/>
 
 # Edit virtual device page
-This one is going to be complicated to explain, sit down, breath, ... :)
-
 It starts all the same as the page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
 > You can modify the name, zone (if bearer token is set ..) and class of the virtual device!
 But you can also add and modify capabilities!
@@ -194,7 +192,59 @@ But you can also add and modify capabilities!
 <br/>
 
 # New capability page
+This one is going to be complicated to explain, sit down, breath, ... :)
+
+In the first place you need to select a native capability from a physical device, then you will be able to match it to a capability from Homey (either standard or custom).
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/dda0a110-20b8-4ea9-968c-cc248c4009db)
+1. back ... I need to explain once more?
+2. Choose a physical device
+> Refer to [Manage your physical devices page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#manage-your-physical-devices-page) to change their names!
+3. Choose a native capability
+> The list of native capabilities is based on the announcement published by your physical device
+
+> The ESPhome application for Homey use thise annoucement to recognize the supported native capabilities
+
+> Based on the implementation progress, more native capabilities may be support later, do not hesitate to create an enhancement request: [Open an issue](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/new/choose)
+
+<br>
+
+Once a physical device and a native capability has been selected, the page will be updated:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/ba772cca-46e4-4993-845d-4d5a18245279)
+1. You can modify the selected physical device and native capability anytime
+> It will update dynamically the page based on the new selection
+2. Some basic informations are shown regarding the native capability
+> Number usage: it indicates if this native capability of this physical device is already used!
+
+> You may want or not to use the same native capability several times!
+3. The show/hide link will show you even more informations
+> The Configuration and Constraints additional informations are used as default values for the capibility itself (see below)
+4. You can select a compatible capability (standard or custom)
+> The compatible critereas are complicated to explain, there are many (type, readOnly, writeOnly, ...)
+
+> If something looks wrong: [Open an issue](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/new/choose)
+
+> Standard capabilities are designed by Athom BV (manufacturer of Homey): [Homey Capabilities](https://apps-sdk-v3.developer.homey.app/tutorial-device-capabilities.html)
+
+> Custom capabilities are designed (by me) specifically for ESPhome application for homey to enhance the supported use cases: [Custom Capabilities](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/Custom-capabilities)
 
 <br/>
+
+Once a capability is selected, the page will update once more:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/2f357272-78ec-4118-8b1b-163887ab81cb)
+1. You can modify the selected capability anytime
+> It will update dynamically the page based on the new selection
+
+> The title and others options will not be lost
+2. Title: the name of the capability as it will appear in the flows and device
+> It's currently not mandatory, as the title will be decided by default by Homey itself
+
+> However, I advice you to define one yourself
+
+> Worst case, you can set it later [Edit capability page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-capability-page))
+3. Index: refer to [Custom capabilities](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/Custom-capabilities)
+4. Other options: refer to [Capability options](https://apps.developer.homey.app/the-basics/devices/capabilities#capability-options)
+
+<br>
 
 # Edit capability page
