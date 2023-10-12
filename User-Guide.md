@@ -42,7 +42,7 @@ This is the main page which open when you start the Wizard.
 * It loads all your configuration, so it can takes a few seconds to appear
 * The first time, it also loads all the HTML, javascript and so on, so it can be long ...  (up to 10/15 seconds)
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/99eddf71-3be2-4e2c-acdc-7e40de6085f5)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/7f256aa4-ebd1-483d-a524-9f86a59a7b7f)
 1. Those advices only appear after migration from the old Wizard to the new one
 * New users will not experience them
 * Old users need to rename all their physical devices to get ride of it
@@ -57,7 +57,8 @@ This is the main page which open when you start the Wizard.
 * It allow you to quickly **connect to a new physical device**
 6. Simple shortcut to page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
 * It allow you to quickly **add a new virtual device**
-7. See [bearer token limitations](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations) chapter
+7. Got to page [Console Re](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#console-re)
+8. See [bearer token limitations](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki#bearer-token-limitations) chapter
 
 <br/>
 
