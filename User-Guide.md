@@ -258,7 +258,7 @@ It's all the same, but the physical device, native capability, capability and al
 
 <br>
 
-# Console Re
+# Console Re page
 
 ### What is consoleRe
 ConsoleRe is a web application available for free which allows to collect and watch logs as they go.
@@ -288,18 +288,22 @@ In my opinion, those are the most important to protect, nobody care about your I
 
 <br/>
 
-### Configuration
-In the ESPhome application settings, you can enable or disabled console.re.
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/f30474a3-0c57-43b9-b904-347141d799c3)
-
-To activate it, you *must* configure a channel
+### Usage
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/1fcd132a-659e-48a6-95e4-d8be8bcc53bf)
+1. Go back to main page
+2. Validate your modification
+> This link will appear only if you made any modification AND if they are valid
+3. Your channel name
 > Try to make YOUR channel unique and not obvious => avoid console.re/Baldhor :)
+4. Enable or Disable console.re
+> It will disable itself after 6 continuious hours
 
-The setting page show you the link to access consolre.re on your channel: console.re/\<channel>
+> If you restart the application every 5 hours, it will never stop :)
+5. A link to your channel
 > Just open it in a large enough screen (computer :))
 
-Remark: Yes, the interface is ugly, it use the style from Athom BV (manufacturer of Homey), go blame them :) Maybe when I'm bored I will update it using the same style as the Wizard ...
+> You can share it with us/me (in a github issue for exemple), your confidential datas are filtered
+6. A link to this wiki!
 
 <br/>
 
