@@ -263,10 +263,10 @@ It's all the same, but the physical device, native capability, capability and al
 ### What is consoleRe
 ConsoleRe is a web application available for free which allows to collect and watch logs as they go.
 
-By default, the only way to acceSs the logs of a Homey application is to [run it in "developper mode" using "homey app run" command from the cli](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/How-to-run-the-app-from-command-line).
+By default, the only way to access the logs of a Homey application is to [run it in "developper mode" using "homey app run" command from the cli](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/How-to-run-the-app-from-command-line).
 
 **Usage of console.re is for **private** and **occasionnal** use, do not keep the functionnality enabled if you do not need it!**
-> console.re will de disabled automatically after 2 days of continious use
+> console.re will de disabled automatically after 6 hours of continious use
 
 <br/>
 
