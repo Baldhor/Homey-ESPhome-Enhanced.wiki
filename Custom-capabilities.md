@@ -106,6 +106,7 @@ This capability can be used if the native capability is of type **text** and can
 > You can use it if the native capability can be modified, but you want to make it forbidden.
 
 It will appear like this on your device:
+
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/b4963c0a-e9a4-434e-ab73-d8b39e4b79ac)
 
 **The cards associated allows to input the "value" (no constraints).**
@@ -140,6 +141,7 @@ It will appear like this on your device:
 This capability can be used if the native capability is of type **text** and has a list of authorized values.
 
 It will appear like this on your device:
+
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/141cf4b3-913f-4701-85d4-a2a9a819dbf4)
 
 **The cards associated allows to select the "value" from a list.**
@@ -176,6 +178,7 @@ This capability will be proposed **only if** I defined a capbaility with exactly
 > In Homey, the values of an enum capability cannot be dynamic, it has to be implemented for each case (one by one ...)
 
 It will appear like this on your device:
+
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3193b06e-9fc0-4001-a34c-b939a7f9b59d)
 
 **The same cards as ESPhome Select can be used**
