@@ -75,9 +75,7 @@ The end result is that all the custom cards will ask you to select the concerned
 Let's say you have a device which can be set to have a min temperature, a max temperature, and report a current temperature!
 You would expect to have all three inside the same UI component?
 
-... let me laugh a little ...
-
-Athom BV decided that the thermostat ui component will report a current temperature and a target temperature:
+In Homey, the thermostat ui component is limited to a current temperature and a target temperature!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/81b02978-1bbf-4993-8b89-ad33821a1617)
 
