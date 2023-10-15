@@ -101,10 +101,15 @@ You still need to set some title to make it nice :)
 
 <br/>
 
-# esphome_text
-**Those cards allows to input the "value" (no constraints).**
-Usage:
-- Use it if the values are pure text and cannot be modified
+# ESPhome Text
+This capability can be used if the native capability is of type **text** and cannot be modified (read only).
+> You can use it if the native capability can be modified, but you want to make it forbidden.
+
+It will appear like this on your device:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/b4963c0a-e9a4-434e-ab73-d8b39e4b79ac)
+
+**The cards associated allows to input the "value" (no constraints).**
+> And there are no action card!
 
 <br/>
 
@@ -131,10 +136,13 @@ Usage:
 
 <br/>
 
-# esphome_select
-**Those cards allows to select the "value" from a list.**
-Usage:
-- Use it if the values are defined (ie. list of value)
+# ESPhome Select
+This capability can be used if the native capability is of type **text** and has a list of authorized values.
+
+It will appear like this on your device:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/141cf4b3-913f-4701-85d4-a2a9a819dbf4)
+
+**The cards associated allows to select the "value" from a list.**
 
 <br/>
 
@@ -162,6 +170,16 @@ Usage:
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/936cfacb-beb2-4303-82e2-ca28bb532590)
 
 <br/>
+
+# ESPhome Custom Enum
+This capability will be proposed **only if** I defined a capbaility with exactly the same values as the native capability!
+> In Homey, the values of an enum capability cannot be dynamic, it has to be implemented for each case (one by one ...)
+
+It will appear like this on your device:
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3193b06e-9fc0-4001-a34c-b939a7f9b59d)
+
+**The same cards as ESPhome Select can be used**
+
 
 # General notes
 1. I'm currently unsure if a modifiable "esphome_text" capability is necessary, but if needed I can add it (compared to esphome_select, it's easy ...) => esphome_text_modifiable?
