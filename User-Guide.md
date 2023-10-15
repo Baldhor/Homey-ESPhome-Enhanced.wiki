@@ -252,7 +252,10 @@ In the first place you need to **select a native capability from a physical devi
 
 # Edit capability page
 Refer to [New capability page](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-capability-page)
-It's all the same, but the physical device, native capability, capability and all the options are already initialized :)
+It's mostly all the same, but the physical device, native capability, capability and all the options are already initialized :)
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/ef3f900c-7901-4250-825c-0c4ce6927b93)
+1. Allows to delete a capability!
 
 **Don't forget to press the apply link at the end :)**
 
