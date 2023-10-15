@@ -183,6 +183,14 @@ It will appear like this on your device:
 
 **The same cards as ESPhome Select can be used**
 
+### esphome_enum_test_AA
+**This one is only for test purpose**
+supported values: one, two three
+
+### esphome_enum_horizontal_swing_mode_AA
+supported values: auto, left, left_center, center, right_center, right
+
+<br>
 
 # General notes
 1. I'm currently unsure if a modifiable "esphome_text" capability is necessary, but if needed I can add it (compared to esphome_select, it's easy ...) => esphome_text_modifiable?
