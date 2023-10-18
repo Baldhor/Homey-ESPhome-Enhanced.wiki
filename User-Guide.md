@@ -67,7 +67,7 @@ This page summarize your physical devices and virtual devices.
 
 It's where you really start to manage your configuration and all your virtual devices.
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/12db6c5b-4c79-4b76-a96d-99c7394f15d3)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/1fd0d837-2cdf-4792-8708-1ce1cf3cbc47)
 > Yes I know, the 'available' are not aligned ... I'm not a CSS expert sorry :)
 1. Go back to page [Main](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#main-page)
 * It will force reload your configuration, but the 'new' physical devices will not be lost
@@ -82,6 +82,20 @@ It's where you really start to manage your configuration and all your virtual de
 * Only show a limited amount of information to keep the list 'small'
 6. Go to page [Edit virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#edit-virtual-device-page)
 * The starting point to check the details of a virtual device, modify or delete it!
+7. hide/show the used physical devices
+> Usefull if you have a long list of physical devices
+
+> Unused(new) physical devices are never hidden
+
+> it will hide automatically if you have (at least one) unused physical devices
+
+> it will hide automatically if you have more than 3 physical devices
+8. Filter on a specific zone
+> By default, it will **show all** zones (sorted by home structure, not alphabetically!)
+
+> You can choose a zone to filter
+
+> Very handy when you have a big house
 
 <br/>
 
