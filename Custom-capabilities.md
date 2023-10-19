@@ -114,7 +114,7 @@ It will appear like this on your device:
 
 <br/>
 
-### Trigger cards:
+### Trigger cards
 - esphome_text_changed: new value is available as a token
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/241ffee1-8179-4bf9-b55c-87193ac8c990)
@@ -125,14 +125,14 @@ It will appear like this on your device:
 
 <br/>
 
-### Condition cards:
+### Condition cards
 - esphome_text_condition: check if the current value match the condition
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/099dd391-2def-40bf-847b-c221a084713c)
 
 <br/>
 
-### Action cards:
+### Action cards
 - _none_
 
 <br/>
@@ -148,7 +148,7 @@ It will appear like this on your device:
 
 <br/>
 
-### Trigger cards:
+### Trigger cards
 - esphome_select_changed: new value is available as a token
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/d8a14e71-3a47-4d6a-9ab9-927c051cc4f7)
@@ -159,14 +159,14 @@ It will appear like this on your device:
 
 <br/>
 
-### Condition cards:
+### Condition cards
 - esphome_select_condition: check if the current value match the condition
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/0a04d734-6d03-4ca3-8142-119eb25ba7b1)
 
 <br/>
 
-### Action cards:
+### Action cards
 - esphome_select_setvalue: modify the current value
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/936cfacb-beb2-4303-82e2-ca28bb532590)
