@@ -185,10 +185,22 @@ It will appear like this on your device:
 
 ### esphome_enum_test_AA
 **This one is only for test purpose**
-supported values: one, two three
+supported values: "one", "two", "three"
+
+### esphome_enum_custom_fan_mode_AA
+supported values: "1", "2", "3", "4", "5", "Automatic"
+
+### esphome_enum_custom_preset_AA
+supported values: "Normal", "Powerful", "Quiet"
 
 ### esphome_enum_horizontal_swing_mode_AA
-supported values: auto, left, left_center, center, right_center, right
+supported values: "auto", "left", "left_center", "center", "right_center", "right"
+
+### esphome_enum_mode_AA
+supported values: "off", "heat_cool", "cool", "heat", "fan_only", "dry"
+
+### esphome_enum_custom_fan_mode_AA
+supported values: "swing", "auto", "up", "up_center", "center", "down_center", "down"
 
 <br>
 
