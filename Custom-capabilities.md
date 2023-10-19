@@ -192,6 +192,7 @@ If you need a custom enum for your specific use case, you can open a [Custom Enu
 
 ### esphome_enum_test_AA
 **This one is only for test purpose**
+
 supported values: "one", "two", "three"
 
 <br>
