@@ -206,8 +206,18 @@ supported values: "Normal", "Powerful", "Quiet"
 
 <br>
 
+### esphome_enum_fan_mode_AA
+supported values: "auto", "low", "medium", "high", "quiet"
+
+<br>
+
 ### esphome_enum_horizontal_swing_mode_AA
 supported values: "auto", "left", "left_center", "center", "right_center", "right"
+
+<br>
+
+### esphome_enum_horizontal_swing_mode_AB
+supported values: "Left", "Left/Center", "Center", "Center/Right", "Right", "Wide", "Spot", "Swing"
 
 <br>
 
@@ -216,8 +226,23 @@ supported values: "off", "heat_cool", "cool", "heat", "fan_only", "dry"
 
 <br>
 
+### esphome_enum_swing_mode_AA
+supported values: "off", "both", "vertical", "horizontal"
+
+<br>
+
 ### esphome_enum_custom_fan_mode_AA
 supported values: "swing", "auto", "up", "up_center", "center", "down_center", "down"
+
+<br>
+
+### esphome_enum_vertical_swing_mode_AA
+supported values: "swing", "auto", "up", "up_center", "center", "down_center", "down"
+
+<br>
+
+### esphome_enum_vertical_swing_mode_AB
+supported values: "Up", "Up/Center", "Center/Down", "Down", "Swing"
 
 <br>
 
