@@ -183,21 +183,38 @@ It will appear like this on your device:
 
 **The same cards as ESPhome Select can be used**
 
+<br>
+
+If you need a custom enum for your specific use case, you can open a [Custom Enum Request](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/new?assignees=Baldhor&labels=custom_enum&projects=&template=custom_enum.md&title=%5BCustom+Enum+Request%5D+xxx)
+> It will cost you a beer!
+
+<br>
+
 ### esphome_enum_test_AA
 **This one is only for test purpose**
 supported values: "one", "two", "three"
 
+<br>
+
 ### esphome_enum_custom_fan_mode_AA
 supported values: "1", "2", "3", "4", "5", "Automatic"
+
+<br>
 
 ### esphome_enum_custom_preset_AA
 supported values: "Normal", "Powerful", "Quiet"
 
+<br>
+
 ### esphome_enum_horizontal_swing_mode_AA
 supported values: "auto", "left", "left_center", "center", "right_center", "right"
 
+<br>
+
 ### esphome_enum_mode_AA
 supported values: "off", "heat_cool", "cool", "heat", "fan_only", "dry"
+
+<br>
 
 ### esphome_enum_custom_fan_mode_AA
 supported values: "swing", "auto", "up", "up_center", "center", "down_center", "down"
