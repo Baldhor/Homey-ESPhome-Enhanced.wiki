@@ -160,11 +160,13 @@ Those cards allows to:
 ### Trigger cards
 - esphome_text_changed: new value is available as a token
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/241ffee1-8179-4bf9-b55c-87193ac8c990)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/63632dc6-037d-41cf-81e3-0d4b3d708354)
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/09d87c39-cb91-4ac8-80af-c07514516b2a)
 
 - esphome_text_changed_to: trigger only if new value is (or isn't) the one expected
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/90546302-a821-47f3-9a76-cd52aabda9b4)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/2d409d89-5b8f-4e14-a3cc-a647e72b631d)
 
 <br/>
 
