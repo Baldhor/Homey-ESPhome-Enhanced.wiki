@@ -153,8 +153,6 @@ Those cards allows to:
 
 > The values proposed will adapt to the context, and it works for all type of capabilities
 
-> For boolean, it will propose "true" and "false" ...
-
 > It considers min, max, precision and step when they are configured!
 
 <br>
