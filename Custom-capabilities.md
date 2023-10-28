@@ -129,35 +129,23 @@ If you need a custom enum for your specific use case, you can open a [Custom Enu
 
 <br/>
 
-### measure_angle
-Just a missing capability from the standard ...
-
-<br>
-
-### measure_duration
-Just a missing capability from the standard ...
-
-<br>
-
-### measure_length
-Just a missing capability from the standard ...
-
-<br>
-
-### measure_weight
-Just a missing capability from the standard ...
+### measure_angle, measure_duration, measure_length and measure_weight
+No idea why, but Homey doesn't propose those capabilities as a standard, so I added them ...
 
 <br>
 
 # Context Aware Cards
+Those cards are compatible with ALL the capabilities (standard or custom)!
+
+<br>
 
 ### Introduction
 Those cards allows to:
-1. Select one of the device capability (standard or custom!)
+1. Select one of the device capability
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/642b8bff-0590-4c97-999f-b8797ac0687e)
 
-2. Select a value compatible with the selected capabilities
+2. Select a value compatible with the selected capability
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/ecb5d4df-fb8e-4153-bf9d-fbb4c42a4328)
 
@@ -165,7 +153,7 @@ Those cards allows to:
 
 > For boolean, it will propose "true" and "false" ...
 
-> It consider min, max, precision and step when they are configured!
+> It considers min, max, precision and step when they are configured!
 
 <br>
 
