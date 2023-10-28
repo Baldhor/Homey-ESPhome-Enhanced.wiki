@@ -95,7 +95,7 @@ You still need to set some title to make it nice :)
 
 <br>
 
-# ESPhome Text
+### ESPhome Text
 This capability can be used if the native capability is of type **text** and cannot be modified (read only).
 > You can use it if the native capability can be modified, but you want to make it forbidden.
 
@@ -105,7 +105,7 @@ It will appear like this on your device:
 
 <br>
 
-# ESPhome Select
+### ESPhome Select
 This capability can be used if the native capability is of type **text** and has a list of authorized values.
 
 It will appear like this on your device:
@@ -114,7 +114,7 @@ It will appear like this on your device:
 
 <br>
 
-# ESPhome Custom Enum
+### ESPhome Custom Enum
 This capability will be proposed **only if** I defined a capbaility with exactly the same values as the native capability!
 > In Homey, the values of an enum capability cannot be dynamic, it has to be implemented for each case (one by one ...)
 
@@ -128,6 +128,26 @@ If you need a custom enum for your specific use case, you can open a [Custom Enu
 > It will cost you a beer!
 
 <br/>
+
+### measure_angle
+Just a missing capability from the standard ...
+
+<br>
+
+### measure_duration
+Just a missing capability from the standard ...
+
+<br>
+
+### measure_length
+Just a missing capability from the standard ...
+
+<br>
+
+### measure_weight
+Just a missing capability from the standard ...
+
+<br>
 
 # Context Aware Cards
 
