@@ -173,12 +173,14 @@ Those cards allows to:
 ### Condition cards
 - esphome_text_condition: check if the current value match (or doesn't match) the condition
 
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/099dd391-2def-40bf-847b-c221a084713c)
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/d0b89416-f904-41ef-adb1-eb5dce5aa898)
 
 <br/>
 
 ### Action cards
 - esphome_text_setvalue: modify the current value
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/8b2af474-89d7-42b1-a2cb-9c427eb24aba)
 
 <br>
 
