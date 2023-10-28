@@ -149,6 +149,8 @@ Those cards allows to:
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/ecb5d4df-fb8e-4153-bf9d-fbb4c42a4328)
 
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/09b7c541-e03c-482c-8015-89ae7f89e473)
+
 > The values proposed will adapt to the context, and it works for all type of capabilities
 
 > For boolean, it will propose "true" and "false" ...
