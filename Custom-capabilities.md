@@ -184,7 +184,7 @@ Those cards allows to:
 
 <br>
 
-# Lsit of existing custom enum implemented
+# List of existing custom enum implemented
 
 <br>
 
