@@ -9,18 +9,10 @@ To understand the concept of ESPhome custom capabilities, you need to understand
 
 <br/>
 
-### Disclaimer
+### Remark
 Athom BV (distributor of Homey) can sometimes be annoying to be honest ...
 They made the possibility to have several times "most" of the capabilities, but they "forgot" to allow filtering on them.
-> As a result, I implemented "context aware" cards!
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/73eee949-b17d-4f6b-9dbb-27cd8d0bedee)
-
-> In the above screen capture, the last two should not appear, as the concerned capability doesn't exist on this device.
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/7c9502a3-1e71-4ccc-a105-543b34145198)
-
-> As you can see, it doesn't propose any "capability" to choose from.
+> As a result, I implemented "context aware" cards (see below)!
 
 <br/>
 
@@ -99,6 +91,10 @@ You still need to set some title to make it nice :)
 
 <br/>
 
+# Custom capabilities
+
+<br>
+
 # ESPhome Text
 This capability can be used if the native capability is of type **text** and cannot be modified (read only).
 > You can use it if the native capability can be modified, but you want to make it forbidden.
@@ -107,10 +103,51 @@ It will appear like this on your device:
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/b4963c0a-e9a4-434e-ab73-d8b39e4b79ac)
 
-**The cards associated allows to input the "value" (no constraints).**
-> And there are no action card!
+<br>
+
+# ESPhome Select
+This capability can be used if the native capability is of type **text** and has a list of authorized values.
+
+It will appear like this on your device:
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/141cf4b3-913f-4701-85d4-a2a9a819dbf4)
+
+<br>
+
+# ESPhome Custom Enum
+This capability will be proposed **only if** I defined a capbaility with exactly the same values as the native capability!
+> In Homey, the values of an enum capability cannot be dynamic, it has to be implemented for each case (one by one ...)
+
+It will appear like this on your device:
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3193b06e-9fc0-4001-a34c-b939a7f9b59d)
 
 <br/>
+
+If you need a custom enum for your specific use case, you can open a [Custom Enum Request](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/new?assignees=Baldhor&labels=custom_enum&projects=&template=custom_enum.md&title=%5BCustom+Enum+Request%5D+xxx)
+> It will cost you a beer!
+
+<br/>
+
+# Context Aware Cards
+
+### Introduction
+Those cards allows to:
+1. Select one of the device capability (standard or custom!)
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/642b8bff-0590-4c97-999f-b8797ac0687e)
+
+2. Select a value compatible with the selected capabilities
+
+![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/ecb5d4df-fb8e-4153-bf9d-fbb4c42a4328)
+
+> The values proposed will adapt to the context, and it works for all type of capabilities
+
+> For boolean, it will propose "true" and "false" ...
+
+> It consider min, max, precision and step when they are configured!
+
+<br>
 
 ### Trigger cards
 - esphome_text_changed: new value is available as a token
@@ -124,67 +161,18 @@ It will appear like this on your device:
 <br/>
 
 ### Condition cards
-- esphome_text_condition: check if the current value match the condition
+- esphome_text_condition: check if the current value match (or doesn't match) the condition
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/099dd391-2def-40bf-847b-c221a084713c)
 
 <br/>
 
 ### Action cards
-- _none_
-
-<br/>
-
-# ESPhome Select
-This capability can be used if the native capability is of type **text** and has a list of authorized values.
-
-It will appear like this on your device:
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/141cf4b3-913f-4701-85d4-a2a9a819dbf4)
-
-**The cards associated allows to select the "value" from a list.**
-
-<br/>
-
-### Trigger cards
-- esphome_select_changed: new value is available as a token
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/d8a14e71-3a47-4d6a-9ab9-927c051cc4f7)
-
-- esphome_select_changed_to: trigger only if new value is (or isn't) the one expected
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3d14e1dd-a80c-43a6-b70f-2511504dfbd0)
-
-<br/>
-
-### Condition cards
-- esphome_select_condition: check if the current value match the condition
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/0a04d734-6d03-4ca3-8142-119eb25ba7b1)
-
-<br/>
-
-### Action cards
-- esphome_select_setvalue: modify the current value
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/936cfacb-beb2-4303-82e2-ca28bb532590)
-
-<br/>
-
-# ESPhome Custom Enum
-This capability will be proposed **only if** I defined a capbaility with exactly the same values as the native capability!
-> In Homey, the values of an enum capability cannot be dynamic, it has to be implemented for each case (one by one ...)
-
-It will appear like this on your device:
-
-![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/3193b06e-9fc0-4001-a34c-b939a7f9b59d)
-
-**The same cards as ESPhome Select can be used**
+- esphome_text_setvalue: modify the current value
 
 <br>
 
-If you need a custom enum for your specific use case, you can open a [Custom Enum Request](https://github.com/Baldhor/Homey-ESPhome-Enhanced/issues/new?assignees=Baldhor&labels=custom_enum&projects=&template=custom_enum.md&title=%5BCustom+Enum+Request%5D+xxx)
-> It will cost you a beer!
+# Lsit of existing custom enum implemented
 
 <br>
 
