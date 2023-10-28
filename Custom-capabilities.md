@@ -11,10 +11,8 @@ To understand the concept of ESPhome custom capabilities, you need to understand
 
 ### Disclaimer
 Athom BV (distributor of Homey) can sometimes be annoying to be honest ...
-They made the possibility to have several times "most" of the capabilities (see below), but they "forgot" to allow filtering on them.
-The results is that the custom capabilities trigger, condition and action cards will appear even if you don't use them!
-
-> That's just a visual pollution, but it's still annoying
+They made the possibility to have several times "most" of the capabilities, but they "forgot" to allow filtering on them.
+> As a result, I implemented "context aware" cards!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/73eee949-b17d-4f6b-9dbb-27cd8d0bedee)
 
