@@ -242,8 +242,3 @@ supported values: "swing", "auto", "up", "up_center", "center", "down_center", "
 
 ### esphome_enum_vertical_swing_mode_AB
 supported values: "Up", "Up/Center", "Center/Down", "Down", "Swing"
-
-<br>
-
-# General notes
-1. I'm currently unsure if a modifiable "esphome_text" capability is necessary, but if needed I can add it (compared to esphome_select, it's easy ...) => esphome_text_modifiable?
