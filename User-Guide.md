@@ -182,6 +182,7 @@ As a first step, you need to give it a name, a zone and a class!
 It starts all the same as the page [New virtual device](https://github.com/Baldhor/Homey-ESPhome-Enhanced/wiki/User-Guide#new-virtual-device-page)
 > You can modify the name, zone (if bearer token is set ..) and class of the virtual device!
 But you can also add and modify capabilities!
+
 > Hint: the edit capability page allows to delete a capability!
 
 ![image](https://github.com/Baldhor/Homey-ESPhome-Enhanced/assets/57640917/158eedfb-b5fd-4066-86ef-c9f639937e7f)
